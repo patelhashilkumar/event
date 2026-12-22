@@ -63,3 +63,5 @@ dataset/
 # Temporary files
 *.tmp
 *.temp
+
+.env
