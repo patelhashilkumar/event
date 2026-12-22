@@ -13,22 +13,22 @@
 <i>Upload a floor plan, mark likely choke points and compare crowd levels.</i></p>
 
 <p align="center">
-  <a href="#-quickstart"><b>💻 Quickstart</b></a> |
-  <a href="#️-read-this-first"><b>⚠️ Read this first</b></a> |
-  <a href="#️-pipeline"><b>🛠️ Pipeline</b></a>
+  <a href="#quickstart"><b>Quickstart</b></a> |
+  <a href="#read-this-first"><b>Read this first</b></a> |
+  <a href="#pipeline"><b>Pipeline</b></a>
 </p>
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## ⚠️ Read this first
+## Read this first
 
 This is a **prototype, not a safety tool**. The neural networks in `app.py` are built but **not trained**, and
 several numbers in the report (such as evacuation impact and flow rate) are randomly generated. Do not use the
 output for real safety decisions.
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## ✨ Features
+## Features
 
 | Feature | What it does |
 |---|---|
@@ -38,21 +38,15 @@ output for real safety decisions.
 | **Reports** | Saved, listed and deletable |
 | **Settings** | Marker colour |
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 🛠️ Pipeline
+## Pipeline
 
-```mermaid
-flowchart LR
-    A["Floor plan image"] --> B["OpenCV<br/>shapes and contours"]
-    B --> C["Choke point scoring"]
-    C --> D["Occupancy scenarios"]
-    D --> E["Marked image and report"]
-```
+<p align="center"><img src="docs/assets/flow.svg" alt="Animated diagram of how Blueprint Choke Point Analysis works" width="100%"></p>
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 💻 Quickstart
+## Quickstart
 
 ```bash
 git clone https://github.com/patelhashilkumar/event.git
@@ -63,9 +57,9 @@ python app.py
 
 Open **http://localhost:5000**.
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 🗂️ Repository
+## Repository
 
 ```text
 app.py            Flask app, image analysis, simulation
@@ -74,8 +68,8 @@ settings.json     marker colour and settings
 reports.json      saved reports
 ```
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 📄 License
+## License
 
 MIT
